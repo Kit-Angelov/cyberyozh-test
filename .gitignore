@@ -1,0 +1,8 @@
+.pytest_cache
+.ruff_cache
+__pycache__/
+.venv
+.env
+pytest.ini
+
+db.sqlite3
